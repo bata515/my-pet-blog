@@ -26,15 +26,21 @@ h1{font-size:clamp(1.35rem,2.6vw,2rem);line-height:1.5;letter-spacing:.01em;font
 .ph{position:absolute;inset:0;clip-path:inset(calc(9% * var(--p,0)) calc(5% * var(--p,0)) calc(5% * var(--p,0)) round calc(36px * var(--p,0)))}
 .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 42%;transform:scale(calc(1.3 - .3 * var(--p,0)));transform-origin:52% 36%}
 .cap{position:absolute;inset:auto 0 0;padding:160px 0 max(40px,6vh);color:#fff;background:linear-gradient(transparent,rgba(20,12,8,.62));opacity:calc(1 - var(--p,0) * 2.2)}
+.cap .in{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.cap .sns{display:flex;gap:10px;flex:none}
+.cap .sns a{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;color:#fff;background:rgba(255,255,255,.2);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transition:background .25s}
+.cap .sns a:hover{background:rgba(255,255,255,.38)}
+.cap .sns svg{width:22px;height:22px}
 .js .hero{height:190vh}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-cam" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></g></symbol><symbol id="i-note" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="18" r="4"/><path d="M12 18V2l7 4"/></g></symbol></svg>
 <header>
 <nav><div class="in"><a href="#top">おこげ</a><a href="#character">性格</a><a href="#name">名前</a><a href="#play">あそぶ</a><a href="#profile">プロフィール</a></div></nav>
 <div class="hero scene" id="top"><div class="stage">
 <div class="ph"><img src="img/smile.jpg" width="1108" height="1477" alt="ピンクのリボンをつけ、口を開けて笑うシーズーのおこげ">
-<div class="cap"><div class="in"><h1>はじめまして、おこげです。</h1></div></div></div>
+<div class="cap"><div class="in"><h1>はじめまして、おこげです。</h1><div class="sns"><a href="https://www.instagram.com/okoge20250914" target="_blank" rel="noopener noreferrer" aria-label="おこげのInstagram"><svg aria-hidden="true"><use href="#i-cam"/></svg></a><a href="https://www.tiktok.com/@okoge229" target="_blank" rel="noopener noreferrer" aria-label="おこげのTikTok"><svg aria-hidden="true"><use href="#i-note"/></svg></a></div></div></div></div>
 </div></div>
 </header>
 
@@ -189,6 +195,24 @@ footer{border-top:1px solid #e6ddd0;padding:22px 0 44px;font-size:14px}footer a{
 <div><dt>体高</dt><dd><span class="nb">23〜26.5</span><small>cm。シーズーの目安です。</small></dd></div>
 <div class="li"><dt>犬種</dt><dd>シーズー<small>名前は北京語で「小さなライオン」。チベットと中国が原産とされ、中国の宮廷で長く飼われてきました。愛情深く、少し頑固なところもあるといわれます。</small></dd></div>
 </dl></div></section>
+
+<style>
+.follow{background:var(--pink);padding:clamp(80px,11vw,140px) 0}
+.follow ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:clamp(28px,4vw,48px)}
+.follow a{display:flex;align-items:center;gap:18px;padding:clamp(22px,3vw,36px);border-radius:28px;background:#fff;color:inherit;text-decoration:none;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.follow a:hover{transform:translateY(-4px)}
+.follow svg{width:34px;height:34px;flex:none}
+.follow b{display:block;font-size:clamp(1.2rem,2.2vw,1.6rem);line-height:1.3}
+.follow small{font-size:15px;overflow-wrap:anywhere}
+.follow i{margin-left:auto;font-style:normal;font-size:1.4rem}
+@media(max-width:760px){.follow ul{grid-template-columns:1fr;gap:12px}}
+</style>
+<section class="follow" id="sns"><div class="in">
+<h2><span>おこげに、</span><span>もっと会える。</span></h2>
+<ul>
+<li><a href="https://www.instagram.com/okoge20250914" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-cam"/></svg><span><b>Instagram</b><small>@okoge20250914</small></span><i aria-hidden="true">↗</i></a></li>
+<li><a href="https://www.tiktok.com/@okoge229" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-note"/></svg><span><b>TikTok</b><small>@okoge229</small></span><i aria-hidden="true">↗</i></a></li>
+</ul></div></section>
 
 <style>
 .sleep{background:var(--night);color:var(--fur);text-align:center;padding:clamp(80px,11vw,140px) 0;overflow:clip}
