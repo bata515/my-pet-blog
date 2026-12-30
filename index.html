@@ -18,7 +18,12 @@ img,svg{display:block;max-width:100%}
 nav{position:fixed;z-index:9;inset:0 0 auto;background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
 nav div{display:flex;align-items:center;gap:2px;height:50px}
 nav a{color:inherit;text-decoration:none;font-size:14px;padding:12px 10px;white-space:nowrap}
-nav a:first-child{font-weight:800;font-size:17px;margin-right:auto;padding-left:0}
+nav .in>a:first-child{font-weight:800;font-size:17px;margin-right:auto;padding-left:0}
+nav .sns{gap:0;flex:none;margin-right:-10px}
+nav .sns a{display:grid;place-items:center;width:42px;height:50px;padding:0;margin:0;transition:color .2s}
+nav .sns a:hover{color:var(--toast)}
+nav .sns svg{width:22px;height:22px}
+@media(max-width:520px){nav .pr{display:none}nav a{padding-inline:6px}}
 :focus-visible{outline:3px solid var(--toast);outline-offset:3px;border-radius:6px}
 .stage{position:relative;height:100vh;height:100svh;overflow:hidden}
 .js .scene .stage{position:sticky;top:0}
@@ -26,21 +31,16 @@ h1{font-size:clamp(1.35rem,2.6vw,2rem);line-height:1.5;letter-spacing:.01em;font
 .ph{position:absolute;inset:0;clip-path:inset(calc(9% * var(--p,0)) calc(5% * var(--p,0)) calc(5% * var(--p,0)) round calc(36px * var(--p,0)))}
 .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 42%;transform:scale(calc(1.3 - .3 * var(--p,0)));transform-origin:52% 36%}
 .cap{position:absolute;inset:auto 0 0;padding:160px 0 max(40px,6vh);color:#fff;background:linear-gradient(transparent,rgba(20,12,8,.62));opacity:calc(1 - var(--p,0) * 2.2)}
-.cap .in{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.cap .sns{display:flex;gap:10px;flex:none}
-.cap .sns a{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;color:#fff;background:rgba(255,255,255,.2);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transition:background .25s}
-.cap .sns a:hover{background:rgba(255,255,255,.38)}
-.cap .sns svg{width:22px;height:22px}
 .js .hero{height:190vh}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-cam" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></g></symbol><symbol id="i-note" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="18" r="4"/><path d="M12 18V2l7 4"/></g></symbol></svg>
 <header>
-<nav><div class="in"><a href="#top">おこげ</a><a href="#character">性格</a><a href="#name">名前</a><a href="#play">あそぶ</a><a href="#profile">プロフィール</a></div></nav>
+<nav><div class="in"><a href="#top">おこげ</a><a href="#character">性格</a><a href="#name">名前</a><a href="#play">あそぶ</a><a class="pr" href="#profile">プロフィール</a><div class="sns"><a href="https://www.instagram.com/okoge20250914" target="_blank" rel="noopener noreferrer" aria-label="おこげのInstagram"><svg aria-hidden="true"><use href="#i-cam"/></svg></a><a href="https://www.tiktok.com/@okoge229" target="_blank" rel="noopener noreferrer" aria-label="おこげのTikTok"><svg aria-hidden="true"><use href="#i-note"/></svg></a></div></div></nav>
 <div class="hero scene" id="top"><div class="stage">
 <div class="ph"><img src="img/smile.jpg" width="1108" height="1477" alt="ピンクのリボンをつけ、口を開けて笑うシーズーのおこげ">
-<div class="cap"><div class="in"><h1><span class="nb">はじめまして、</span><span class="nb">おこげです。</span></h1><div class="sns"><a href="https://www.instagram.com/okoge20250914" target="_blank" rel="noopener noreferrer" aria-label="おこげのInstagram"><svg aria-hidden="true"><use href="#i-cam"/></svg></a><a href="https://www.tiktok.com/@okoge229" target="_blank" rel="noopener noreferrer" aria-label="おこげのTikTok"><svg aria-hidden="true"><use href="#i-note"/></svg></a></div></div></div></div>
+<div class="cap"><div class="in"><h1><span class="nb">はじめまして、</span><span class="nb">おこげです。</span></h1></div></div></div>
 </div></div>
 </header>
 
