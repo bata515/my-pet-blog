@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>おこげ</title>
+<meta name="robots" content="noindex">
+<style>
+:root{color-scheme:light;--ink:#1d1410;--fur:#fffaf3;--toast:#d98a35;--mint:#b5e3d5;--pink:#f8cdd0;--night:#1b130e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.75 "Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",sans-serif;overflow-x:clip;line-break:strict}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}
+h2{font-size:clamp(1.9rem,5.6vw,4.2rem);line-height:1.25;letter-spacing:-.03em;font-weight:700;text-wrap:balance}
+h2 span,.nb{display:inline-block}
+img,svg{display:block;max-width:100%}
+.in{max-width:1180px;margin:0 auto;padding:0 max(20px,5vw)}
+nav{position:fixed;z-index:9;inset:0 0 auto;background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+nav div{display:flex;align-items:center;gap:2px;height:50px}
+nav a{color:inherit;text-decoration:none;font-size:14px;padding:12px 10px;white-space:nowrap}
+nav a:first-child{font-weight:800;font-size:17px;margin-right:auto;padding-left:0}
+:focus-visible{outline:3px solid var(--toast);outline-offset:3px;border-radius:6px}
+.stage{position:relative;height:100vh;height:100svh;overflow:hidden}
+.js .scene .stage{position:sticky;top:0}
+h1{font-size:clamp(1.35rem,2.6vw,2rem);line-height:1.5;letter-spacing:.01em;font-weight:600}
+.ph{position:absolute;inset:0;clip-path:inset(calc(9% * var(--p,0)) calc(5% * var(--p,0)) calc(5% * var(--p,0)) round calc(36px * var(--p,0)))}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 42%;transform:scale(calc(1.3 - .3 * var(--p,0)));transform-origin:52% 36%}
+.cap{position:absolute;inset:auto 0 0;padding:160px 0 max(40px,6vh);color:#fff;background:linear-gradient(transparent,rgba(20,12,8,.62));opacity:calc(1 - var(--p,0) * 2.2)}
+.js .hero{height:190vh}
+</style>
+</head>
+<body>
+<header>
+<nav><div class="in"><a href="#top">おこげ</a><a href="#character">性格</a><a href="#name">名前</a><a href="#play">あそぶ</a><a href="#profile">プロフィール</a></div></nav>
+<div class="hero scene" id="top"><div class="stage">
+<div class="ph"><img src="img/smile.jpg" width="1108" height="1477" alt="ピンクのリボンをつけ、口を開けて笑うシーズーのおこげ">
+<div class="cap"><div class="in"><h1>はじめまして、おこげです。</h1></div></div></div>
+</div></div>
+</header>
+
+<style>
+.words{background:var(--night);color:var(--fur)}
+.js .words{height:360vh}
+.words .stage{display:flex;align-items:center}
+.words li{list-style:none;font-size:min(8.4vw,4.6rem,10vh);line-height:1.5;letter-spacing:-.03em;font-weight:700;transition:opacity .35s,transform .5s cubic-bezier(.2,.8,.2,1);transform-origin:0 50%}
+.js .words li{opacity:.2;transform:scale(.94)}
+.js .words li.on{opacity:1;transform:none}
+</style>
+<section class="words scene" id="character"><div class="stage"><ul class="in" style="width:100%">
+<li>食いしん坊。</li><li>おてんば。</li><li>人が大好き。</li><li>お散歩も大好き。</li><li>お風呂だけ、苦手。</li>
+</ul></div></section>
+
+<style>
+.walk{background:var(--mint);padding:clamp(88px,13vw,170px) 0 clamp(72px,10vw,130px);overflow:clip}
+.walk svg{width:100%;height:auto;margin:28px 0 18px;overflow:visible}
+.walk g use{transition:opacity .25s}
+.js .walk g use{opacity:0}.js .walk g use.on{opacity:1}
+.walk figure{border-radius:32px;overflow:hidden;aspect-ratio:4/3;max-height:82vh;width:100%}
+.walk img{width:100%;height:100%;object-fit:cover;transform:scale(calc(1.32 - .3 * var(--v,1)));transform-origin:50% 35%}
+.two{display:grid;grid-template-columns:1.45fr 1fr;gap:16px}
+.two figure{aspect-ratio:auto;height:min(72vh,620px)}
+@media(max-width:600px){.two{grid-template-columns:minmax(0,1fr);gap:12px}.two figure{height:auto;aspect-ratio:1}.walk figure:first-child img{transform:scale(calc(1.65 - .3 * var(--v,1)))}}
+</style>
+<section class="walk" data-v><div class="in">
+<h2><span>今日も、</span><span>お散歩日和。</span></h2>
+<svg viewBox="0 0 1000 120" aria-hidden="true"><defs><g id="paw" fill="#1d1410"><ellipse cx="0" cy="7" rx="12" ry="10"/><circle cx="-14" cy="-6" r="5.5"/><circle cx="-5" cy="-13" r="5.8"/><circle cx="6" cy="-13" r="5.8"/><circle cx="15" cy="-6" r="5.5"/></g></defs><g id="trail"></g></svg>
+<div class="two"><figure><img src="img/walk.jpg" width="1000" height="750" alt="リードをつけて、うれしそうに立ち止まるおこげ"></figure>
+<figure><img src="img/bush.jpg" width="1200" height="1244" alt="植え込みの葉のかげで寝そべるおこげ" style="object-position:50% 60%"></figure></div>
+</div></section>
+
+<style>
+.wear figure{display:grid;gap:18px;align-content:center;justify-items:center;padding:74px 20px 28px;background:var(--c1)}
+.wear img{width:auto;height:min(66vh,118vw);aspect-ratio:3/4;object-fit:cover;border-radius:32px}
+.wear .stage{height:auto}
+.js .wear{height:380vh}.js .wear .stage{height:100vh;height:100svh}
+.js .wear figure{position:absolute;inset:0;clip-path:inset(calc(100% * (1 - var(--c,1))) 0 0)}
+.js .wear img{transform:scale(calc(1.12 - .12 * var(--c,1)))}
+@media(min-width:800px){.wear figure{grid-template-columns:1fr 1fr;gap:5vw;align-items:center;padding:74px max(5vw,calc((100vw - 1180px)/2 + 40px)) 36px}.wear img{height:min(76vh,54vw);order:2;justify-self:center}.wear h2{justify-self:start;font-size:clamp(2rem,4.4vw,3.8rem)}}
+.wear h2{text-align:center}.wear h2 span{white-space:nowrap}@media(min-width:800px){.wear h2{text-align:left}}
+</style>
+<section class="wear scene" id="wear"><div class="stage">
+<figure style="--c1:#f6d3cd"><h2><span>お洋服で、</span><span>おでかけ。</span></h2><img src="img/pink.jpg" width="1108" height="1477" alt="ピンクのフードつきのお洋服を着て笑うおこげ"></figure>
+<figure style="--c1:#f2e4c4"><h2><span>ひつじさんに、</span><span>変身。</span></h2><img src="img/sheep.jpg" width="1108" height="1477" alt="ひつじの帽子をかぶり、お正月の飾りの前で座るおこげ"></figure>
+<figure style="--c1:#a9232b;color:#fff"><h2><span>サンタさんにも、</span><span>なりました。</span></h2><img src="img/santa.jpg" width="1071" height="1428" alt="サンタ帽の飾りがついた丸い窓から顔と前足を出すおこげ"></figure>
+</div></section>
+
+<style>
+.xmas{position:relative;height:100vh;height:100svh;overflow:hidden;color:#fff;background:#5d3a30}
+.xmas img{width:100%;height:100%;object-fit:cover;object-position:54% 40%;transform:scale(calc(1.25 - .25 * var(--v,1)))}
+.xmas .tx{position:absolute;inset:auto 0 0;padding:150px 0 48px;background:linear-gradient(transparent,rgba(30,12,8,.72))}
+.xmas i{position:absolute;top:-12px;border-radius:50%;background:#fff;animation:snow linear infinite}
+@keyframes snow{to{transform:translate(var(--x),106vh)}}
+</style>
+<section class="xmas" data-v><img src="img/xmas.jpg" width="1456" height="1125" alt="クリスマスの飾りに囲まれ、首をかしげて笑うおこげ"><div id="snow" aria-hidden="true"></div><div class="tx"><div class="in"><h2><span>クリスマスも、</span><span>この笑顔。</span></h2></div></div></section>
+
+<style>
+.name{background:#fffdf6}
+.js .name{height:260vh}
+.name .stage>div{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.name p{max-width:27em;margin:26px auto 0;font-size:clamp(1.05rem,2.4vw,1.4rem);text-wrap:pretty}
+.name .burn{background:var(--toast);clip-path:circle(calc(var(--p,1) * 175% - 12%) at 50% 108%)}
+.name h2{font-size:clamp(2.3rem,8vw,5.6rem)}
+</style>
+<section class="name scene" id="name"><div class="stage">
+<div aria-hidden="true"><h2 class="in"><span>白い</span><span>ごはんが、</span></h2></div>
+<div class="burn"><div class="in"><h2><span>こんがり、</span><span>おこげ。</span></h2><p>白と茶色の毛並みが、お鍋の底にできるおこげみたいだったから。それが、この名前の由来です。</p></div></div>
+</div></section>
+
+<style>
+.play{background:var(--pink);padding:clamp(88px,12vw,150px) 0 0;text-align:center;overflow:clip}
+.play .say{min-height:1.8em;margin-top:14px;font-size:clamp(1.05rem,2.6vw,1.35rem);font-weight:600}
+.acts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:22px 0 8px}
+.acts button{font:inherit;font-weight:700;min-height:50px;padding:0 24px;border:0;border-radius:99px;background:var(--ink);color:#fff;cursor:pointer;transition:transform .15s}
+.acts button:active{transform:scale(.94)}
+#dog{width:min(100%,620px);margin:0 auto;cursor:grab;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;overflow:visible}
+#dog .f{display:none}
+#dog.pet .open,#dog.eat .open,#dog.bath .open{display:none}
+#dog.pet .f.joy,#dog.eat .f.joy,#dog.bath .f.no{display:inline}
+#dog.bath .grin{display:none}#dog.bath .f.frown{display:inline}
+#dog g{transform-box:view-box}
+#el{transform-origin:150px 60px}#er{transform-origin:250px 60px}#head{transform-origin:200px 230px}
+.pet #el,.eat #el{animation:fl .32s 4 alternate ease-in-out}.pet #er,.eat #er{animation:fr .32s 4 alternate ease-in-out}
+.eat #head{animation:nod .24s 6 alternate}.bath #head{animation:no .14s 10 alternate ease-in-out}
+@keyframes fl{to{transform:rotate(13deg)}}@keyframes fr{to{transform:rotate(-13deg)}}
+@keyframes nod{to{transform:translateY(7px)}}@keyframes no{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+.bit{position:absolute;pointer-events:none;width:34px;height:34px;margin:-17px;animation:up 1.1s forwards ease-out}
+.bit.drop{animation:dn .5s forwards ease-in}
+@keyframes up{to{transform:translate(var(--x),-150px) scale(1.5);opacity:0}}
+@keyframes dn{from{transform:translateY(-190px) rotate(-120deg)}85%{opacity:1}to{transform:scale(.4);opacity:0}}
+</style>
+<section class="play" id="play"><div class="in">
+<h2><span>なでて、</span><span>ごきげんに。</span></h2>
+<p class="say" id="say" aria-live="polite">頭をなでてみてください。</p>
+<div class="acts"><button id="b-pet" type="button">なでる</button><button id="b-eat" type="button">おやつ</button><button id="b-bath" type="button">お風呂</button></div>
+<div id="yard" style="position:relative">
+<svg id="dog" viewBox="0 14 400 358" role="img" aria-label="土鍋から笑顔を出すおこげのイラスト">
+<path d="M104 290c-6-46 32-80 96-80s102 34 96 80z" fill="#d9ab74"/><path d="M146 290c0-40 20-62 54-62s54 22 54 62z" fill="#fffaf3"/>
+<g id="head">
+<defs><clipPath id="hd"><path d="M200 50c-60 0-96 38-96 90 0 56 42 98 96 98s96-42 96-98c0-52-36-90-96-90z"/></clipPath></defs>
+<g clip-path="url(#hd)"><path d="M100 40h200v210H100z" fill="#fffaf3"/>
+<path d="M96 70c44-4 76 26 82 66 4 30-18 46-44 48-24 2-40-14-44-30zM304 70c-44-4-76 26-82 66-4 30 18 46 44 48 24 2 40-14 44-30z" fill="#c08a55"/>
+<ellipse cx="150" cy="144" rx="27" ry="25" fill="#6a4122"/><ellipse cx="250" cy="144" rx="27" ry="25" fill="#6a4122"/></g>
+<g id="el"><path d="M160 52C104 48 70 88 60 146c-4 26-6 50 2 70 18 12 42 10 58-2 2-24-4-50 0-78 4-32 18-60 40-84z" fill="#a0652f"/><path d="M82 120c-8 26-10 52-8 80m24-88c-8 28-8 56-6 88" fill="none" stroke="#7d4a1e" stroke-width="3" stroke-linecap="round"/></g>
+<g id="er"><path d="M240 52c56-4 90 36 100 94 4 26 6 50-2 70-18 12-42 10-58-2-2-24 4-50 0-78-4-32-18-60-40-84z" fill="#a0652f"/><path d="M318 120c8 26 10 52 8 80m-24-88c8 28 8 56 6 88" fill="none" stroke="#7d4a1e" stroke-width="3" stroke-linecap="round"/></g>
+<g class="open" id="eyes"><circle cx="153" cy="146" r="17" fill="#1a0f0a"/><circle cx="247" cy="146" r="17" fill="#1a0f0a"/><circle cx="159" cy="139" r="5.5" fill="#fff"/><circle cx="253" cy="139" r="5.5" fill="#fff"/></g>
+<path class="f joy" d="M136 150c6-16 28-16 34 0m60 0c6-16 28-16 34 0" fill="none" stroke="#1a0f0a" stroke-width="7" stroke-linecap="round"/>
+<path class="f no" d="M140 134l24 12-24 12m120-24-24 12 24 12" fill="none" stroke="#1a0f0a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200 160c-26-10-56 2-60 26-2 20 14 30 26 30 6 14 20 20 34 20s28-6 34-20c12 0 28-10 26-30-4-24-34-36-60-26z" fill="#fffaf3"/>
+<g class="grin"><path d="M170 189c18 6 42 6 60 0 2 22-12 39-30 39s-32-17-30-39z" fill="#4a1719"/><path d="M182 212c4-10 32-10 36 0-3 9-10 13-18 13s-15-4-18-13z" fill="#e8808a"/><path d="M200 176v14m-32-2c12 8 26 8 32 2 6 6 20 6 32-2" fill="none" stroke="#1a0f0a" stroke-width="4" stroke-linecap="round"/></g>
+<path class="f frown" d="M200 176v14m-22 16c8-14 36-14 44 0" fill="none" stroke="#1a0f0a" stroke-width="5" stroke-linecap="round"/>
+<path d="M200 178c-13 0-21-9-21-16 0-7 9-11 21-11s21 4 21 11c0 7-8 16-21 16z" fill="#1a0f0a"/>
+</g>
+<path d="M200 248c-20-18-46-18-50-6-3 12 2 24 10 28 12 2 30-8 40-22 10 14 28 24 40 22 8-4 13-16 10-28-4-12-30-12-50 6z" fill="#ee9aa3"/><circle cx="200" cy="249" r="8" fill="#d97883"/>
+<path d="M18 292h36v22H28c-14 0-18-14-10-22zm364 0h-36v22h26c14 0 18-14 10-22z" fill="#120c08"/><path d="M42 280h316c0 52-34 92-84 92H126c-50 0-84-40-84-92z" fill="#1d1410"/><rect x="34" y="272" width="332" height="20" rx="10" fill="#3d2d24"/><path d="M66 318c6 18 16 30 30 38" fill="none" stroke="#6d5546" stroke-width="5" stroke-linecap="round"/>
+<g fill="#fffaf0"><rect x="108" y="252" width="50" height="42" rx="20"/><rect x="242" y="252" width="50" height="42" rx="20"/></g><path d="M126 280v11m14-11v11m120-11v11m14-11v11" stroke="#c9b48f" stroke-width="3" stroke-linecap="round"/>
+</svg></div>
+</div></section>
+
+<style>
+.rest{background:var(--night);color:var(--fur);position:relative;overflow:clip}
+.rest .im{height:100vh;height:100svh;overflow:hidden}
+.rest img{width:100%;height:100%;object-fit:cover;object-position:52% 0;transform:scale(calc(1.25 - .25 * var(--v,1)));transform-origin:50% 40%}
+.rest .tx{position:absolute;inset:auto 0 0;padding:150px max(20px,5vw) 48px;background:linear-gradient(transparent,rgba(20,12,8,.8))}
+@media(max-width:799px){.rest .im{height:74vh;height:74svh}.rest img{transform:scale(calc(1.14 - .14 * var(--v,1)))}}
+@media(min-width:800px){.rest{display:grid;grid-template-columns:1fr 1.15fr}.rest .tx{position:static;order:-1;align-self:center;background:none;padding:0 0 0 max(5vw,calc((100vw - 1180px)/2 + 5vw))}.rest h2{font-size:clamp(2.2rem,4.4vw,3.8rem)}}
+</style>
+<section class="rest" data-v><div class="im"><img src="img/rest.jpg" width="1455" height="1700" alt="クッションにあごをのせてくつろぐおこげ"></div>
+<div class="tx"><h2><span>遊んだら、</span><span>ひと休み。</span></h2></div></section>
+
+<style>
+.pf{padding:clamp(88px,12vw,150px) 0 72px}
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:clamp(28px,5vw,56px)}
+.bento>div{grid-column:span 2;border-radius:28px;padding:26px;min-height:230px;display:flex;flex-direction:column;justify-content:space-between;gap:20px;background:#f5efe6}
+.bento dt{font-weight:700;font-size:15px}
+.bento dd{font-size:clamp(1.8rem,4.2vw,2.9rem);line-height:1.2;font-weight:800;letter-spacing:-.04em}
+.bento small{display:block;font-size:14px;line-height:1.6;font-weight:400;letter-spacing:0;margin-top:8px}
+.bento .bd{grid-column:span 4;background:var(--toast)}.bento .bd dd{font-size:clamp(3rem,10vw,7rem);line-height:1.05}
+.bento .li{grid-column:span 4;background:var(--night);color:var(--fur)}
+.sw{display:flex}.sw i{width:64px;height:64px;border-radius:50%;margin-right:-14px;border:3px solid #f5efe6}
+@media(max-width:760px){.bento{gap:12px}.bento>div{grid-column:span 3;padding:20px;min-height:190px;border-radius:24px}.bento .bd,.bento .li{grid-column:1/-1}.sw i{width:50px;height:50px}}
+footer{border-top:1px solid #e6ddd0;padding:22px 0 44px;font-size:14px}footer a{color:inherit}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<section class="pf" id="profile"><div class="in">
+<h2>プロフィール</h2>
+<dl class="bento">
+<div class="bd"><dt>誕生日</dt><dd>9月14日<small id="days">毎年9月14日にお祝いします。</small></dd></div>
+<div><dt>毛色</dt><dd><span class="sw" aria-hidden="true"><i style="background:#fff"></i><i style="background:#d9ab74"></i><i style="background:#a0652f"></i></span><small style="font-size:1.05rem;font-weight:700">白と茶色</small></dd></div>
+<div><dt>体高</dt><dd><span class="nb">23〜26.5</span><small>cm。シーズーの目安です。</small></dd></div>
+<div class="li"><dt>犬種</dt><dd>シーズー<small>名前は北京語で「小さなライオン」。チベットと中国が原産とされ、中国の宮廷で長く飼われてきました。愛情深く、少し頑固なところもあるといわれます。</small></dd></div>
+</dl></div></section>
+
+<style>
+.sleep{background:var(--night);color:var(--fur);text-align:center;padding:clamp(80px,11vw,140px) 0;overflow:clip}
+.sleep figure{margin:0 auto clamp(28px,4vw,48px);width:min(100%,900px);border-radius:32px;overflow:hidden}
+.sleep img{width:100%;height:auto;transform:scale(calc(1.2 - .2 * var(--v,1)))}
+</style>
+<section class="sleep" data-v><div class="in"><figure><img src="img/sleep.jpg" width="1100" height="745" alt="ピンクのベッドで丸くなって眠るおこげ"></figure><h2><span>おやすみ、</span><span>おこげ。</span></h2></div></section>
+<footer><div class="in">犬種の説明の出典：<a href="https://www.royalcanin.com/jp/dogs/breeds/breed-library/shih-tzu">ロイヤルカナン「シーズー」</a></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),all=s=>[...document.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,clamp=x=>Math.min(1,Math.max(0,x));
+
+// 誕生日までの日数
+const now=new Date(),t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+let bd=new Date(now.getFullYear(),8,14);if(bd<t0)bd=new Date(now.getFullYear()+1,8,14);
+const left=Math.round((bd-t0)/864e5);
+$('days').textContent=left?`次の誕生日まで、あと${left}日。`:'今日が誕生日です。おめでとう、おこげ。';
+
+// 足あと
+const N=innerWidth<700?9:16;
+$('trail').innerHTML=Array.from({length:N},(_,i)=>`<use href="#paw" transform="translate(${30+i*940/(N-1)} ${60+Math.sin(i*.7)*22+(i%2?20:-20)}) rotate(90) scale(${N<10?2.1:1.15})"/>`).join('');
+
+// 雪
+if(!calm)$('snow').innerHTML=Array.from({length:32},()=>{const r=Math.random,s=3+r()*6;return`<i style="left:${r()*100}%;width:${s}px;height:${s}px;opacity:${.5+r()*.5};--x:${r()*120-60}px;animation-duration:${7+r()*8}s;animation-delay:-${r()*15}s"></i>`}).join('');
+
+// スクロールに合わせた動き
+const fits=all('.wear figure');
+const scenes=all('.scene'),views=all('[data-v]'),lines=all('.words li'),paws=all('#trail use');
+if(!calm){
+  document.documentElement.classList.add('js');
+  let wait=false;
+  const draw=()=>{wait=false;const h=innerHeight;
+    for(const s of scenes){const r=s.getBoundingClientRect();if(r.bottom<-h||r.top>h*2)continue;
+      const p=clamp(-r.top/(r.height-h));
+      if(s.classList.contains('words')){const k=Math.min(lines.length-1,Math.floor(p*lines.length*1.02));lines.forEach((l,i)=>l.classList.toggle('on',p>.96||i===k))}
+      else if(s.id==='wear')fits.forEach((f,i)=>f.style.setProperty('--c',i?clamp((p-(i-1)*.42-.14)/.26).toFixed(4):1));
+      else s.style.setProperty('--p',(s.id==='name'?clamp((p-.12)/.6):clamp(p/.72)).toFixed(4))}
+    for(const s of views){const r=s.getBoundingClientRect(),v=clamp((h-r.top)/(h+r.height*.4));s.style.setProperty('--v',v.toFixed(4));
+      if(s.classList.contains('walk'))paws.forEach((u,i)=>u.classList.toggle('on',v*1.5-.42>i/N))}};
+  const ask=()=>{if(!wait){wait=true;requestAnimationFrame(draw)}};
+  addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);draw();
+}
+
+// おこげと遊ぶ
+const dog=$('dog'),yard=$('yard'),say=$('say'),eyes=$('eyes');
+const heart='<svg viewBox="0 0 24 24"><path d="M12 21C5 15 2 11.500 2 7.500A5 5 0 0 1 12 6a5 5 0 0 1 10 1.500C22 11.500 19 15 12 21z" fill="#d8485b"/></svg>';
+const bone='<svg viewBox="0 0 24 24"><path d="M7 9.500h10a3 3 0 1 1 3 2.500 3 3 0 1 1-3 2.500H7A3 3 0 1 1 4 12a3 3 0 1 1 3-2.500z" fill="#a0652f"/></svg>';
+let pets=0,treats=0,timer;
+const mood=(m,ms)=>{clearTimeout(timer);dog.classList.remove('pet','eat','bath');void dog.getBoundingClientRect();dog.classList.add(m);timer=setTimeout(()=>dog.classList.remove(m),ms)};
+const bit=(html,x,y,c='')=>{const e=document.createElement('span');e.className='bit '+c;e.innerHTML=html;e.style.left=x+'px';e.style.top=y+'px';e.style.setProperty('--x',(Math.random()*90-45)+'px');yard.append(e);setTimeout(()=>e.remove(),1100)};
+const spot=(fx,fy)=>{const r=dog.getBoundingClientRect(),y=yard.getBoundingClientRect();return[r.left-y.left+r.width*fx,r.top-y.top+r.height*fy]};
+const pet=(x,y)=>{pets++;if(!dog.classList.contains('pet'))mood('pet',1300);bit(heart,x,y);
+  say.textContent=pets<5?'うれしい。もっと、もっと。':pets<15?`${pets}回なでられて、ごきげん。`:`${pets}回目。もう、とろけそう。`};
+$('b-pet').onclick=()=>pet(...spot(.35+Math.random()*.3,.18));
+$('b-eat').onclick=()=>{treats++;bit(bone,...spot(.5,.53),'drop');setTimeout(()=>mood('eat',1500),calm?0:430);say.textContent=treats<3?'ぱくっ。おかわり、ある？':`${treats}個目。まだまだ食べられます。`};
+$('b-bath').onclick=()=>{mood('bath',1500);say.textContent='いやいや。お風呂だけは、苦手。'};
+let last=0;
+const at=e=>{const y=yard.getBoundingClientRect();return[e.clientX-y.left,e.clientY-y.top]};
+dog.addEventListener('pointerdown',e=>{last=Date.now();pet(...at(e))});
+dog.addEventListener('pointermove',e=>{if((e.buttons||e.pointerType==='touch')&&Date.now()-last>170){last=Date.now();pet(...at(e))}});
+addEventListener('pointermove',e=>{const r=dog.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+  const dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height*.37),d=Math.hypot(dx,dy)||1,m=Math.min(7,d/25);
+  eyes.setAttribute('transform',`translate(${(dx/d*m).toFixed(1)} ${(dy/d*m).toFixed(1)})`)},{passive:true});
+}
+</script>
+</body>
+</html>
